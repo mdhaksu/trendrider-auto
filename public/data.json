@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T04:34:20.661Z",
-  "generatedAtKST": "2026-11-28 13:34 KST",
+  "generatedAt": "2026-11-29T03:29:57.936Z",
+  "generatedAtKST": "2026-11-29 12:29 KST",
   "platforms": {
     "musinsa": {
       "label": "무신사",
@@ -23,141 +23,15 @@
         },
         {
           "rank": 2,
-          "brand": "108파운드",
-          "name": "Low Straight Jean_Dark Blue",
+          "brand": "프렌치시크",
+          "name": "로셀 밍크기모 부츠컷 트레이닝 팬츠_F6F786TR",
           "price": "",
           "cat": "",
-          "img": "https://img.29cm.co.kr/item/202611/11f1dda3841cbe6497a8db90c2453978.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4218737"
+          "img": "https://img.29cm.co.kr/next-product/2026/11/12/aa6abf238cdf4c3d855a6bdf6ed4f22f_20261112122008.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4371645"
         },
         {
           "rank": 3,
-          "brand": "휘게 언더웨어",
-          "name": "[2차 리오더/BEST] 플레인 코튼 브라렛 팬티 세트",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202611/11f1e3232c43feeeb7a84f9bc7cd44fd.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/2575519"
-        },
-        {
-          "rank": 4,
-          "brand": "시야쥬",
-          "name": "[29CM 단독/해삐PICK] SIPT7218 커브드 밴딩 조거 팬츠_Melange gray",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202611/11f1dbe8dc4ac882aa2dd957d4fff3fa.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4323201"
-        },
-        {
-          "rank": 5,
-          "brand": "튜드먼트",
-          "name": "[7차 리오더][알로하, 꼬민지, 곰송이 PICK][4COLORS][부클소재,패딩 안감] CLASSIC WOOL HALF COAT",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202611/11f1e2525d525bedaa2d8f3c1748215b.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/2835282"
-        },
-        {
-          "rank": 6,
-          "brand": "오프아워",
-          "name": "(uni) 오프아워 피치기모 수면잠옷 16종 1택",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202610/11f1c5dce9106aa890edf1567830941a.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/2777238"
-        },
-        {
-          "rank": 7,
-          "brand": "틸아이다이",
-          "name": "[72H 혜택][곰송이 PICK]Fur highneck reversible mustang [TIWT06MU03]_Cream",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202611/11f1dd9824b84762aa2de9aac8dc9081.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4338080"
-        },
-        {
-          "rank": 8,
-          "brand": "수아레 우먼",
-          "name": "[29 단독][에리얼카럽X수아레]_(우먼)실키 울 블렌드 니트 - 7 COLOR",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202609/11f1b26f04ab605294a3b90a0d9c98cc.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4244390"
-        },
-        {
-          "rank": 9,
-          "brand": "틸아이다이",
-          "name": "[72H 혜택][우시은 PICK]Toggle reversible mustang [TIWT06MU01]_Brown",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202611/11f1dbd7d4409671b5d9b78d7d8557d8.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4338084"
-        },
-        {
-          "rank": 10,
-          "brand": "조이그라이슨",
-          "name": "[29CM 단독][3rd] Stripe Faux Mink Fur Jacket KF6WH5130_94",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202610/11f1cb91f6d29bcc99ae3d6788eec8be.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4255905"
-        },
-        {
-          "rank": 11,
-          "brand": "커스텀어클락 우먼",
-          "name": "슬림 터틀넥 골지 니트 8 COLOR COWKT006",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202611/11f1de5d5365050497a8e98f03a7acb3.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/3491553"
-        },
-        {
-          "rank": 12,
-          "brand": "포르어",
-          "name": "[29CM 단독](5차_12/3 순차배송) 플리스 조거 팬츠 (스카이 블루)",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202610/11f1cae84c4b1be6b393cb540ab6a6f9.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4285931"
-        },
-        {
-          "rank": 13,
-          "brand": "마롭",
-          "name": "2302 니트 코듀로이 밴딩 팬츠 (블랙)",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202512/11f0dcaafcc51230a540bf9f86461fff.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/3694401"
-        },
-        {
-          "rank": 14,
-          "brand": "108파운드",
-          "name": "[사이즈추가]Molly Reversible Shearling Coat_Dark brown",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202609/11f1b571a211721a94a3dd255f6fe5ab.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/3531193"
-        },
-        {
-          "rank": 15,
-          "brand": "노티아",
-          "name": "[곰송이PICK] HIGH NECK SHEARLING FUR COAT_BEIGE",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202611/11f1d652728ab07baa2dcb12d766644c.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4276969"
-        },
-        {
-          "rank": 16,
-          "brand": "녹섭",
-          "name": "[13차 리오더][XL 사이즈 추가] velour layer vest_bk",
-          "price": "",
-          "cat": "",
-          "img": "https://img.29cm.co.kr/item/202511/11f0c67b98e4e56a83881969751dda64.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/3560958"
-        },
-        {
-          "rank": 17,
           "brand": "링더벨",
           "name": "[당일출고][15차][29CM 단독] Meryl Fur Long Coat",
           "price": "",
@@ -166,31 +40,157 @@
           "url": "https://www.29cm.co.kr/product/catalog/4243602"
         },
         {
-          "rank": 18,
-          "brand": "어다울",
-          "name": "[연선 착용] Bokashi winter puff half sleeve knit - black",
+          "rank": 4,
+          "brand": "도씨",
+          "name": "[엔믹스 PICK] 플러피 긴팔 로브 원피스 수면 카라 커플 잠옷 세트 18종",
           "price": "",
           "cat": "",
-          "img": "https://img.29cm.co.kr/item/202610/11f1c63c2898410990ed61640e6864c3.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4291099"
+          "img": "https://img.29cm.co.kr/item/202611/11f1e168865483fab7a807b19c97d856.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/3420926"
+        },
+        {
+          "rank": 5,
+          "brand": "유라고",
+          "name": "[바로배송]_[5차 리오더][기장선택][기모] Winter comfort string pants_2colors",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202511/11f0ba2047b773288388c52e3da30ba4.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/3619976"
+        },
+        {
+          "rank": 6,
+          "brand": "유라고",
+          "name": "[1차 리오더] Color block fleece t-shirt_2colors",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1d900e0539f9daa2dc14233d5d24a.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4330092"
+        },
+        {
+          "rank": 7,
+          "brand": "주디앤",
+          "name": "따뜻한 폭닥 수면 파자마 모음 8종",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1ea1e63ea8c00998c755dabf57085.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4364486"
+        },
+        {
+          "rank": 8,
+          "brand": "스텝어라운드",
+          "name": "[곰송이 PICK] [6차] Fleece Baggy Banding Pants_MELANGE GREY",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1de3ef118350297a82be9c9603e95.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4326748"
+        },
+        {
+          "rank": 9,
+          "brand": "틸아이다이",
+          "name": "[72H 혜택][곰송이 PICK]Fur highneck reversible mustang [TIWT06MU03]_Cream",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1dd9824b84762aa2de9aac8dc9081.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4338080"
+        },
+        {
+          "rank": 10,
+          "brand": "가니송",
+          "name": "[령은 PICK] Rabbit Scarf Inner Top_4colors",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1ea071ee0b6ee84bf9f1769d6a506.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4274062"
+        },
+        {
+          "rank": 11,
+          "brand": "틸아이다이",
+          "name": "[72H 혜택][우시은 PICK]Toggle reversible mustang [TIWT06MU01]_Brown",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1dbd7d4409671b5d9b78d7d8557d8.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4338084"
+        },
+        {
+          "rank": 12,
+          "brand": "파르티멘토 우먼",
+          "name": "BOUCLE FLEECE ROUNDING PANTS_20COLOR",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202610/11f1d2a304f0ad9baa2d852cfff51d37.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4290714"
+        },
+        {
+          "rank": 13,
+          "brand": "틸아이다이",
+          "name": "[72H 혜택]Fur highneck reversible mustang [TIWT06MU04]_Brown",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1d76535d7cd56b5d9e15ff82575fc.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4338079"
+        },
+        {
+          "rank": 14,
+          "brand": "108파운드",
+          "name": "Low Straight Jean_Dark Blue",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1dda3841cbe6497a8db90c2453978.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4218737"
+        },
+        {
+          "rank": 15,
+          "brand": "녹섭",
+          "name": "[13차 리오더][XL 사이즈 추가] velour layer vest_bk",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202511/11f0c67b98e4e56a83881969751dda64.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/3560958"
+        },
+        {
+          "rank": 16,
+          "brand": "유라고",
+          "name": "[4차 리오더][with 다희] Wholegarment back slit wool skirt_2colors",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202610/11f1c2c65b1964e58aaeadf08f82520a.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4284630"
+        },
+        {
+          "rank": 17,
+          "brand": "토르테",
+          "name": "[15th]Jacquard Flower Maxi Long Skirt Black",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202610/11f1bdf8879231a28aae7bd98c869011.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4265952"
+        },
+        {
+          "rank": 18,
+          "brand": "도씨",
+          "name": "[엔믹스 PICK] 사계절 긴팔 카라 커플 잠옷 상하 세트 모음전 23종",
+          "price": "",
+          "cat": "",
+          "img": "https://img.29cm.co.kr/item/202611/11f1e1689a39bf4baa2d4331ef43ad47.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/3932814"
         },
         {
           "rank": 19,
-          "brand": "아틀리에 나인",
-          "name": "[보라끌레르, 정린 PICK] (T-7309)TUCK DETAIL DRAPE KNIT",
+          "brand": "르바",
+          "name": "[7차] All-day Cotton V-neck Knit - Black",
           "price": "",
           "cat": "",
-          "img": "https://img.29cm.co.kr/item/202609/11f1a803a462c2d084ce1d5544dbff3b.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4171616"
+          "img": "https://img.29cm.co.kr/item/202608/11f1a03d9c9ba0de85e1cb75f38189f5.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/4137655"
         },
         {
           "rank": 20,
-          "brand": "러브유쏘머치",
-          "name": "[10th] Fur Collared Down Jumper (black)",
+          "brand": "108파운드",
+          "name": "[사이즈추가]Molly Reversible Shearling Coat_Dark brown",
           "price": "",
           "cat": "",
-          "img": "https://img.29cm.co.kr/item/202610/11f1d2b2342298b9aa2da7e8b2cf4966.jpg?width=400&format=webp",
-          "url": "https://www.29cm.co.kr/product/catalog/4289592"
+          "img": "https://img.29cm.co.kr/item/202609/11f1b571a211721a94a3dd255f6fe5ab.jpg?width=400&format=webp",
+          "url": "https://www.29cm.co.kr/product/catalog/3531193"
         }
       ],
       "ok": true,
@@ -199,9 +199,190 @@
     },
     "rakuten": {
       "label": "라쿠텐 패션",
-      "items": [],
-      "ok": false,
-      "error": "라쿠텐 상품 목록 로드 실패 (셀렉터/차단 확인)",
+      "items": [
+        {
+          "rank": 1,
+          "brand": "UNITED ARROWS green label relaxing",
+          "name": "",
+          "price": "4,950",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/693/hp6693-07_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/HP6693/"
+        },
+        {
+          "rank": 2,
+          "brand": "SK-II",
+          "name": "",
+          "price": "45,430",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/686/pc3686-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/PC3686/"
+        },
+        {
+          "rank": 3,
+          "brand": "FREAK’S STORE",
+          "name": "",
+          "price": "7,198",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/263/sn2263-25_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SN2263/"
+        },
+        {
+          "rank": 4,
+          "brand": "URBAN RESEARCH",
+          "name": "",
+          "price": "35,640",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/335/st6335-04_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/ST6335/"
+        },
+        {
+          "rank": 5,
+          "brand": "va",
+          "name": "",
+          "price": "22,000",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/119/qx6119-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/QX6119/"
+        },
+        {
+          "rank": 6,
+          "brand": "UNITED ARROWS green label relaxing",
+          "name": "",
+          "price": "5,940",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/895/ee0895-03_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/EE0895/"
+        },
+        {
+          "rank": 7,
+          "brand": "SLOBE IENA",
+          "name": "",
+          "price": "28,600",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/424/sq5424-03_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SQ5424/"
+        },
+        {
+          "rank": 8,
+          "brand": "New Balance",
+          "name": "",
+          "price": "17,930",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/445/sz8445-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SZ8445/"
+        },
+        {
+          "rank": 9,
+          "brand": "A BATHING APE",
+          "name": "",
+          "price": "15,400",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/510/sh8510-07_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SH8510/"
+        },
+        {
+          "rank": 10,
+          "brand": "FREAK’S STORE",
+          "name": "",
+          "price": "10,495",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/340/sn4340-16_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SN4340/"
+        },
+        {
+          "rank": 11,
+          "brand": "FREAK’S STORE",
+          "name": "",
+          "price": "10,791",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/089/ss3089-07_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SS3089/"
+        },
+        {
+          "rank": 12,
+          "brand": "Drawer",
+          "name": "",
+          "price": "266,310",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/864/sj7864-03_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SJ7864/"
+        },
+        {
+          "rank": 13,
+          "brand": "A.P.C.",
+          "name": "",
+          "price": "132,000",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/457/sv7457-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SV7457/"
+        },
+        {
+          "rank": 14,
+          "brand": "TATRAS CONCEPT STORE",
+          "name": "",
+          "price": "130,900",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/221/sn6221-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SN6221/"
+        },
+        {
+          "rank": 15,
+          "brand": "POLA",
+          "name": "",
+          "price": "19,800",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/423/sv2423-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SV2423/"
+        },
+        {
+          "rank": 16,
+          "brand": "UNITED ARROWS green label relaxing",
+          "name": "",
+          "price": "11,682",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/835/tg2835-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/TG2835/"
+        },
+        {
+          "rank": 17,
+          "brand": "Spick & Span",
+          "name": "",
+          "price": "6,930",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/673/sr5673-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/SR5673/"
+        },
+        {
+          "rank": 18,
+          "brand": "COACH OUTLET",
+          "name": "",
+          "price": "35,750",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/244/qv4244-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/QV4244/"
+        },
+        {
+          "rank": 19,
+          "brand": "45R",
+          "name": "",
+          "price": "231,000",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/581/te1581-01_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/TE1581/"
+        },
+        {
+          "rank": 20,
+          "brand": "DUVETICA",
+          "name": "",
+          "price": "231,000",
+          "cat": "",
+          "img": "https://tshop.r10s.jp/stylife/cabinet/item/511/qu0511-05_1.jpg?fitin=165:198&composite-to=center,center|165:198",
+          "url": "https://brandavenue.rakuten.co.jp/item/QU0511/"
+        }
+      ],
+      "ok": true,
+      "error": null,
       "source": "live"
     },
     "zozo": {
